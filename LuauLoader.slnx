@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ConsoleAux/ConsoleAux.vcxproj" Id="c2e1b0e4-4986-43cb-aee4-357579d4355a" />
+  <Project Path="LuauLoader/LuauLoader.vcxproj" Id="4661bcc7-1185-47e9-87a0-92caa4f1d571" />
+</Solution>
